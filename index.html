@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareWell Multispeciality Hospital</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">CareWell Hospital</div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#appointment">Appointments</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Quality Care You Can Trust</h1>
+        <p>
+          CareWell Multispeciality Hospital provides round-the-clock emergency
+          care, advanced diagnostics, and experienced doctors across multiple
+          departments.
+        </p>
+        <div class="hero-cta">
+          <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+          <a href="#services" class="btn btn-outline">View Services</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>24x7 Emergency</h2>
+        <p><strong>Phone:</strong> +91-98765 43210</p>
+        <p><strong>Address:</strong> 5-4-123, Main Road, Hyderabad</p>
+        <p><strong>Ambulance:</strong> +91-99999 11111</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="section-inner">
+      <h2 class="section-title">About Us</h2>
+      <p class="section-subtitle">
+        A modern hospital focused on patient-centric care and technology-driven
+        treatment.
+      </p>
+
+      <div class="about-grid">
+        <div>
+          <p>
+            CareWell Multispeciality Hospital is a 100-bed facility with
+            state-of-the-art ICU, operation theatres, and diagnostic labs. Our
+            goal is to provide affordable and high-quality healthcare to
+            individuals and families.
+          </p>
+          <p>
+            With a team of experienced doctors, nurses, and technicians, we
+            offer specialized services in Cardiology, Orthopedics, Pediatrics,
+            General Medicine, and more.
+          </p>
+          <p>
+            We also provide preventive health checkups, vaccination programs,
+            and online appointment scheduling for your convenience.
+          </p>
+        </div>
+        <div>
+          <!-- About image -->
+          <img
+            src="images/hospital-building.jpg"
+            alt="Hospital building"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="section-inner">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">
+        Comprehensive medical services under one roof.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Emergency & Trauma</h3>
+          <p>
+            24x7 emergency unit with dedicated trauma care, ambulance support,
+            and rapid response team.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>General Medicine</h3>
+          <p>
+            Diagnosis and treatment of common illnesses, chronic diseases, and
+            health checkups.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>Cardiology</h3>
+          <p>
+            Heart health services including ECG, ECHO, stress tests, and
+            consultations.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>Orthopedics</h3>
+          <p>
+            Treatment for fractures, joint pain, sports injuries, and joint
+            replacement.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>Pediatrics</h3>
+          <p>
+            Complete child care including vaccinations, growth monitoring, and
+            illness management.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>Diagnostic Lab</h3>
+          <p>
+            Fully equipped lab for blood tests, imaging, and health screenings.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section id="doctors">
+    <div class="section-inner">
+      <h2 class="section-title">Our Doctors</h2>
+      <p class="section-subtitle">
+        Experienced and caring professionals for every department.
+      </p>
+
+      <div class="doctor-grid">
+        <div class="doctor-card">
+          <div class="doctor-avatar">
+            <img src="images/doctor1.jpg" alt="Doctor 1" />
+          </div>
+          <h3>Dr. Anil Kumar</h3>
+          <p><strong>Specialization:</strong> General Physician</p>
+          <p><strong>Experience:</strong> 10+ years</p>
+        </div>
+        <div class="doctor-card">
+          <div class="doctor-avatar">
+            <img src="images/doctor2.jpg" alt="Doctor 2" />
+          </div>
+          <h3>Dr. Shreya Rao</h3>
+          <p><strong>Specialization:</strong> Cardiologist</p>
+          <p><strong>Experience:</strong> 8+ years</p>
+        </div>
+        <div class="doctor-card">
+          <div class="doctor-avatar">
+            <img src="images/doctor3.jpg" alt="Doctor 3" />
+          </div>
+          <h3>Dr. Rajesh R</h3>
+          <p><strong>Specialization:</strong> Orthopedic Surgeon</p>
+          <p><strong>Experience:</strong> 12+ years</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment -->
+  <section id="appointment">
+    <div class="section-inner">
+      <h2 class="section-title">Book an Appointment</h2>
+      <p class="section-subtitle">
+        Fill in your details and we will confirm your appointment via phone or
+        email.
+      </p>
+
+      <div class="appointment-layout">
+        <form id="appointmentForm">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input id="name" name="name" type="text" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              pattern="[0-9]{10}"
+              required
+              placeholder="10-digit number"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email (optional)</label>
+            <input id="email" name="email" type="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="department">Department *</label>
+            <select id="department" name="department" required>
+              <option value="">-- Select Department --</option>
+              <option>General Medicine</option>
+              <option>Cardiology</option>
+              <option>Orthopedics</option>
+              <option>Pediatrics</option>
+              <option>Diagnostic Lab</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Preferred Date *</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Symptoms / Notes</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            Submit Appointment
+          </button>
+        </form>
+
+        <div class="info-box">
+          <h3>OP Timings</h3>
+          <p><strong>Mon – Sat:</strong> 9:00 AM – 8:00 PM</p>
+          <p><strong>Sunday:</strong> 10:00 AM – 2:00 PM</p>
+          <br />
+          <h3>Contact</h3>
+          <p><strong>Reception:</strong> +91-88888 22222</p>
+          <p><strong>Email:</strong> info@carewellhospital.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-inner">
+      <h2 class="section-title">Contact & Location</h2>
+      <p class="section-subtitle">
+        Reach out to us for any emergency or appointment-related queries.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-details">
+          <p><strong>CareWell Multispeciality Hospital</strong></p>
+          <p>5-4-123, Main Road, Kukatpally, Hyderabad, Telangana - 500072</p>
+          <p><strong>Phone:</strong> +91-98765 43210</p>
+          <p><strong>Ambulance:</strong> +91-99999 11111</p>
+          <p><strong>Email:</strong> support@carewellhospital.com</p>
+        </div>
+        <div class="map-placeholder">
+          <p><strong>Location Map</strong></p>
+          <p>
+            You can embed a Google Map iframe here later. For now, this is just
+            a placeholder box in the layout.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 CareWell Multispeciality Hospital. All Rights Reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
